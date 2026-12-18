@@ -1,0 +1,19 @@
+{
+  "snaps": true,
+  "xml": true,
+  "titles": false,
+  "lang": "ru",
+  "isActivated": true,
+  "debug": false,
+  "channel_text": "@smartcve",
+  "custom_texts": [
+    "КАМЕРУ ВЗЛОМАЛИ",
+    "УМНЫЕ ЧЕЧЕНЦЫ",
+    "by @smartcve",
+    ""
+  ],
+  "dummy_login": "krushitel",
+  "dummy_pass": "TancuiPantera1337",
+  "discord_rpc": false,
+  "profile": "smartpss"
+}
